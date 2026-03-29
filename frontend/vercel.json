@@ -1,0 +1,15 @@
+{
+  "framework": "nextjs",
+  "redirects": [
+    {
+      "source": "/analyse",
+      "destination": "/analyze",
+      "permanent": true
+    },
+    {
+      "source": "/analysis",
+      "destination": "/analyze",
+      "permanent": true
+    }
+  ]
+}
